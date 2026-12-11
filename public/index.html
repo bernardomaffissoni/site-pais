@@ -47,10 +47,12 @@ h1{color:var(--deep);font-size:clamp(38px,4.7vw,60px);line-height:1.08;margin-bo
 .esc{position:relative;margin-top:-2px;background:var(--deep);color:#fbeeec;padding:clamp(170px,25vw,330px) 0 clamp(64px,7vw,96px)}
 .esc h2 span{display:block;font-size:clamp(23px,2.5vw,32px);line-height:1.35;letter-spacing:-.01em;color:var(--rosa);margin-bottom:16px;text-indent:-.42em}
 .esc h2{font-size:clamp(50px,9vw,118px);line-height:1;letter-spacing:-.03em}
-.fala{margin:clamp(84px,11vw,150px) 0 0 var(--eixo);max-width:29em}
-.fala>p:first-child{font-size:21px}
-.quem{font-size:16px;margin-top:24px;color:var(--rosa)}
-.placa{margin-top:clamp(84px,9vw,130px);max-width:25em;color:var(--rosa)}
+.fala{display:grid;grid-template-columns:var(--eixo) minmax(0,1fr);margin-top:clamp(56px,6vw,84px)}
+.fala p{grid-column:2;max-width:29em}
+.fala .diz{font-size:21px}
+.fala .quem{grid-column:1;grid-row:1;max-width:17em;padding-top:5px;font-size:16px;color:var(--rosa)}
+.quem b{display:block;font-weight:600;color:#fff}
+.fala .placa{margin-top:36px;color:var(--rosa)}
 .placa b{font-weight:400;color:#fff}
 
 /* holding: continua na coluna da resposta, porque é a mesma conversa */
@@ -87,8 +89,9 @@ footer .in{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-betwee
  .chao p{font-size:18px;line-height:1.5;margin-bottom:20px}
  .esc{padding-top:190px}
  .esc h2 span{text-indent:0;max-width:12em}
- .fala{margin-left:12%}
- .fala>p:first-child{font-size:19px}
+ .fala{display:block;margin-top:48px}
+ .fala .diz{font-size:19px}
+ .fala .quem{margin-top:22px;padding:0;max-width:none}
  .ct{padding-bottom:110px}
  .hold .in{display:block}
  .texto{margin-top:26px;font-size:18px}
@@ -118,10 +121,10 @@ footer .in{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-betwee
 <section class="esc" id="escritorio"><div class="in">
  <h2><span>“O que as pessoas mais perguntam quando estão na minha frente é</span> se o problema delas tem solução.”</h2>
  <div class="fala">
-  <p>“Quando me procuram com um problema grande, eu tento acalmar. O que eu falo depende da pessoa, depende de qual é o problema e depende da minha experiência com ele.”</p>
-  <p class="quem">Carlos Fernandes, OAB/PR 21.381. <span style="white-space:nowrap">Formou-se</span> na Unisinos em dezembro de 1993. No dia 1º de janeiro, abriu o escritório.</p>
+  <p class="diz">“Quando me procuram com um problema grande, eu tento acalmar. O que eu falo depende da pessoa, depende de qual é o problema e depende da minha experiência com ele.”</p>
+  <p class="quem"><b>Carlos Fernandes</b>OAB/PR 21.381. <span style="white-space:nowrap">Formou-se</span> na Unisinos em dezembro de 1993. No dia 1º de janeiro, abriu o escritório.</p>
+  <p class="placa" data-aprovar>Na recepção tem uma placa. Está escrito: <b>todo problema tem solução.</b> Teve gente que só chegou até ali, leu a frase e depois contou ao Carlos que ela ajudou.</p>
  </div>
- <p class="placa" data-aprovar>Na recepção tem uma placa. Está escrito: <b>todo problema tem solução.</b> Teve gente que só chegou até ali, leu a frase e depois contou ao Carlos que ela ajudou.</p>
 </div></section>
 <section class="hold" id="holding"><div class="in">
  <h2>O que é uma holding familiar</h2>
