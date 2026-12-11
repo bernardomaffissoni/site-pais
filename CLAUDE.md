@@ -5,10 +5,10 @@ Fale com o Bernardo em português, direto. Para ver o site, use o servidor `site
 
 ## Decidido
 - Foco: holding familiar e planejamento sucessório. Outras áreas em uma linha só.
-- Visual: branco e vinho da logo, chão vinho com duas araucárias (a velha e a nova), sem colina rosa nem outras árvores, Source Serif 4 + Source Sans 3. Aprovado na direção; não recomeçar.
+- Visual: branco e vinho da logo, uma colina vinho com o título apoiado nela, sem araucárias (a mãe do Bernardo disse que não combinam com a região; não voltar com elas), Source Serif 4 + Source Sans 3. Aprovado na direção; não recomeçar.
 - A voz vem do áudio dele (`material/audio-carlos.txt`). Nada de erro aleatório, grade de cartões, ícones genéricos ou degradê decorativo (exceção pedida pelo Bernardo: branco para rosado, separando holding e contato).
 - Interpretação (dez/2026): um único momento forte, "se o problema delas tem solução". Nenhuma outra seção pode competir com ele.
-- Motivos: título apoiado no chão da colina (bens e terra); araucária velha com falha à esquerda (tempo no mesmo lugar) e árvore nova no mesmo chão (sucessão); vazio vinho antes da pergunta (ele ouve primeiro); nome à esquerda, resposta e placa à direita, nos mesmos eixos da holding (é uma conversa só); "Tem família que não precisa de uma" isolada (honestidade).
+- Motivos: título apoiado no chão da colina (bens e terra); vazio vinho antes da pergunta (ele ouve primeiro); nome à esquerda, resposta e placa à direita, nos mesmos eixos da holding (é uma conversa só); "Tem família que não precisa de uma" isolada (honestidade).
 - Recomendado: este site substituir o atual e receber o link do Instagram. O Carlos ainda não confirmou.
 
 ## Regras
@@ -31,6 +31,7 @@ Fale com o Bernardo em português, direto. Para ver o site, use o servidor `site
 - Versão anterior: `material/versao-anterior.html` (fora do git) e commits da `main`.
 
 ## Falta
+- [ ] Carlos corrigir a versão mais jurídica do texto da holding (pedido da mãe, rascunho enviado ao Bernardo em 10/12/2026). Manter frases curtas.
 - [ ] Carlos aprovar o que está com `data-aprovar` no HTML: relato da placa, texto da holding e "Quando quiser conversar, é só chamar."
 - [ ] Carlos aprovar textos e falas (as frases foram ajustadas de leve) e o uso de "todo problema tem solução"
 - [ ] Confirmar outras áreas e atendimento em todo o Brasil
