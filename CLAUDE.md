@@ -27,7 +27,7 @@ Fale com o Bernardo em português, direto. Para ver o site, use o servidor `site
 - advfernandes.com (antigo, sem HTTPS, usa Flash): DNS na KingHost, e-mail no Google. Ao trocar DNS, copiar antes todos os registros e preservar os MX.
 
 ## Publicação
-- Push na `main` vai ao ar sozinho. A interpretação está no ramo local `interpretacao`: só juntar e enviar com ok do Bernardo.
+- Push na `main` vai ao ar sozinho. Só enviar com ok do Bernardo. A interpretação foi publicada no link de teste em 10/12/2026, ainda sem a aprovação do Carlos.
 - Versão anterior: `material/versao-anterior.html` (fora do git) e commits da `main`.
 
 ## Falta
