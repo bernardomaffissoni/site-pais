@@ -71,7 +71,7 @@ h1{color:var(--deep);font-size:clamp(38px,4.7vw,60px);line-height:1.08;margin-bo
 .ct .in{position:relative}
 .ct h2{font-size:clamp(30px,3vw,38px);margin-bottom:26px}
 .onde{margin-top:40px;max-width:27em}
-.onde+p{margin-top:14px}
+.onde~p{margin-top:14px;max-width:27em}
 .ct p a{display:inline-block;padding:4px 0}
 footer{position:relative;margin-top:-2px;background:var(--deep);color:var(--rosa);font-size:15px;padding:22px 0 34px}
 footer .in{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between}
@@ -115,7 +115,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-betwee
  </div><div class="in"><h1>Holding familiar<br class="m"> e planejamento<br class="m"> sucessório</h1></div></div>
  <div class="chao"><div class="in">
   <p>Carlos Fernandes, advogado em Francisco Beltrão desde 1994. Atende na cidade e, à distância, em todo o Brasil.</p>
-  <a class="btn" data-contato href="tel:+554635242942">Ligar (46) 3524-2942</a>
+  <a class="btn" href="https://wa.me/5546999185377">Chamar no WhatsApp</a>
  </div></div>
 </section>
 <section class="esc" id="escritorio"><div class="in">
@@ -140,20 +140,13 @@ footer .in{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-betwee
 <section class="ct" id="contato"><div aria-hidden="true">
 <svg class="chao-linha" viewBox="0 0 1000 46" preserveAspectRatio="none"><path fill="currentColor" d="M0 34Q240 44 470 30T800 12Q910 8 1000 22V46H0Z"/></svg>
 </div><div class="in">
- <h2 data-aprovar>Quando quiser conversar, ligue.</h2>
- <a class="btn" data-contato href="tel:+554635242942">Ligar (46) 3524-2942</a>
- <p class="onde">O escritório fica na Avenida Júlio Assis Cavalheiro, 138, em Francisco Beltrão, Paraná. CEP 85601-000. <a href="https://www.google.com/maps/search/?api=1&query=Avenida+J%C3%BAlio+Assis+Cavalheiro+138+Francisco+Beltr%C3%A3o+PR" target="_blank" rel="noopener">Ver no mapa</a></p>
- <p>Se preferir escrever: <a href="mailto:carlos@advfernandes.com">carlos@advfernandes.com</a></p>
+ <h2 data-aprovar>Quando quiser conversar, é só chamar.</h2>
+ <a class="btn" href="https://wa.me/5546999185377">Chamar no WhatsApp</a>
+ <p class="onde">Se preferir ligar: <a href="tel:+554635242942">(46) 3524-2942</a></p>
+ <p>Por e-mail: <a href="mailto:carlos@advfernandes.com">carlos@advfernandes.com</a></p>
+ <p>O escritório fica na Avenida Júlio Assis Cavalheiro, 138, em Francisco Beltrão, Paraná. CEP 85601-000. <a href="https://www.google.com/maps/search/?api=1&query=Avenida+J%C3%BAlio+Assis+Cavalheiro+138+Francisco+Beltr%C3%A3o+PR" target="_blank" rel="noopener">Ver no mapa</a></p>
 </div></section>
 </main>
 <footer><div class="in"><span>Dhue Fernandes Advocacia</span><span>Carlos Fernandes, OAB/PR 21.381</span></div></footer>
-<script>
-// Preencha com DDI + DDD + número (ex.: 5546999999999) para os botões abrirem o WhatsApp.
-const WHATSAPP = "";
-if (WHATSAPP) document.querySelectorAll("[data-contato]").forEach(b => {
-  b.href = "https://wa.me/" + WHATSAPP;
-  b.textContent = "Chamar no WhatsApp";
-});
-</script>
 </body>
 </html>

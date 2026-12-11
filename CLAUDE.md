@@ -19,8 +19,8 @@ Fale com o Bernardo em português, direto. Para ver o site, use o servidor `site
 ## Dados
 - Carlos Fernandes, OAB/PR 21.381. Unisinos, formado em dez/1993. Escritório aberto em 01/01/1994.
 - Av. Júlio Assis Cavalheiro, 138, Francisco Beltrão, PR, 85601-000. Fixo (46) 3524-2942.
-- WhatsApp provável: (46) 99918-5377, a confirmar. Vai em `WHATSAPP`, no fim de `public/index.html`, como `5546999185377`. Com o campo vazio, os botões ligam para o fixo. Ao preencher, acrescentar o fixo no texto do contato, porque hoje ele só aparece nos botões.
-- E-mail carlos@advfernandes.com: veio do site antigo, a confirmar.
+- WhatsApp: (46) 99918-5377, confirmado pelo Bernardo. Está nos dois botões (`wa.me/5546999185377`). O fixo fica no texto do contato.
+- E-mail: carlos@advfernandes.com, confirmado pelo Bernardo.
 
 ## Sites atuais
 - advogadocarlosfernandes.com.br (parece Builderall; link da bio do Instagram): os dois botões de WhatsApp usam `wa.me/4630552942`, número errado. Corrigir lá primeiro.
@@ -31,11 +31,11 @@ Fale com o Bernardo em português, direto. Para ver o site, use o servidor `site
 - Versão anterior: `material/versao-anterior.html` (fora do git) e commits da `main`.
 
 ## Falta
-- [ ] Carlos aprovar o que está com `data-aprovar` no HTML: relato da placa, texto da holding e "Quando quiser conversar, ligue."
+- [ ] Carlos aprovar o que está com `data-aprovar` no HTML: relato da placa, texto da holding e "Quando quiser conversar, é só chamar."
 - [ ] Carlos aprovar textos e falas (as frases foram ajustadas de leve) e o uso de "todo problema tem solução"
-- [ ] Confirmar WhatsApp, e-mail, outras áreas e atendimento em todo o Brasil
+- [ ] Confirmar outras áreas e atendimento em todo o Brasil
 - [ ] Foto da placa (seção vinho, ao lado da frase da placa) e dele trabalhando (entre a resposta e a holding)
-- [ ] Logo em tamanho maior (a atual tem 177 px)
+- Logo: não existe arquivo maior que o atual (177 px). Não pedir de novo.
 - [x] GitHub: repositório privado `site-pais`
 - [x] Cloudflare (Worker estático `site-pais`, não Pages): cada push na `main` publica só `public`, conforme `wrangler.jsonc`. Link de teste: https://site-pais.bernardo-db1.workers.dev
 - [ ] Aprovação por escrito, e só depois o domínio
