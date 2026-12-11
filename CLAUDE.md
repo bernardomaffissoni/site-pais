@@ -5,8 +5,10 @@ Fale com o Bernardo em português, direto. Para ver o site, use o servidor `site
 
 ## Decidido
 - Foco: holding familiar e planejamento sucessório. Outras áreas em uma linha só.
-- Visual: branco e vinho da logo, colinas com araucárias irregulares, Source Serif 4 + Source Sans 3. Aprovado na direção; não recomeçar.
-- A voz vem do áudio dele (`material/audio-carlos.txt`). Cada irregularidade tem motivo: pergunta gigante, resposta deslocada, árvores tortas. Nada de erro aleatório, grade de cartões, ícones genéricos ou degradê decorativo.
+- Visual: branco e vinho da logo, colinas com três araucárias desenhadas, Source Serif 4 + Source Sans 3. Aprovado na direção; não recomeçar.
+- A voz vem do áudio dele (`material/audio-carlos.txt`). Nada de erro aleatório, grade de cartões, ícones genéricos ou degradê decorativo.
+- Interpretação (dez/2026): um único momento forte, "se o problema delas tem solução". Nenhuma outra seção pode competir com ele.
+- Motivos: título apoiado no chão da colina (bens e terra); araucária velha com falha à esquerda (tempo no mesmo lugar) e árvore nova no mesmo chão (sucessão), que volta sozinha no fim; vazio vinho antes da pergunta (ele ouve primeiro); resposta deslocada (outra pessoa falando); "Tem família que não precisa de uma" isolada (honestidade).
 - Recomendado: este site substituir o atual e receber o link do Instagram. O Carlos ainda não confirmou.
 
 ## Regras
@@ -24,10 +26,15 @@ Fale com o Bernardo em português, direto. Para ver o site, use o servidor `site
 - advogadocarlosfernandes.com.br (parece Builderall; link da bio do Instagram): os dois botões de WhatsApp usam `wa.me/4630552942`, número errado. Corrigir lá primeiro.
 - advfernandes.com (antigo, sem HTTPS, usa Flash): DNS na KingHost, e-mail no Google. Ao trocar DNS, copiar antes todos os registros e preservar os MX.
 
+## Publicação
+- Push na `main` vai ao ar sozinho. A interpretação está no ramo local `interpretacao`: só juntar e enviar com ok do Bernardo.
+- Versão anterior: `material/versao-anterior.html` (fora do git) e commits da `main`.
+
 ## Falta
+- [ ] Carlos aprovar o que está com `data-aprovar` no HTML: relato da placa, texto da holding e "Quando quiser conversar, ligue."
 - [ ] Carlos aprovar textos e falas (as frases foram ajustadas de leve) e o uso de "todo problema tem solução"
 - [ ] Confirmar WhatsApp, e-mail, outras áreas e atendimento em todo o Brasil
-- [ ] Foto da placa da recepção (na seção vinho, junto da frase da placa) e foto dele trabalhando
+- [ ] Foto da placa (seção vinho, ao lado da frase da placa) e dele trabalhando (entre a resposta e a holding)
 - [ ] Logo em tamanho maior (a atual tem 177 px)
 - [x] GitHub: repositório privado `site-pais`
 - [x] Cloudflare (Worker estático `site-pais`, não Pages): cada push na `main` publica só `public`, conforme `wrangler.jsonc`. Link de teste: https://site-pais.bernardo-db1.workers.dev
