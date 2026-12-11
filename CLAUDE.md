@@ -5,10 +5,10 @@ Fale com o Bernardo em português, direto. Para ver o site, use o servidor `site
 
 ## Decidido
 - Foco: holding familiar e planejamento sucessório. Outras áreas em uma linha só.
-- Visual: branco e vinho da logo, uma colina vinho com o título apoiado nela, sem araucárias (a mãe do Bernardo disse que não combinam com a região; não voltar com elas), Source Serif 4 + Source Sans 3. Aprovado na direção; não recomeçar.
-- A voz vem do áudio dele (`material/audio-carlos.txt`). Nada de erro aleatório, grade de cartões, ícones genéricos ou degradê decorativo (exceção pedida pelo Bernardo: branco para rosado, separando holding e contato).
+- Visual: branco e verde bem escuro (`#10261c`, escolhido em 10/12/2026 porque o vinho com rosa não agradou; versão vinho em `material/versao-vinho.html`), uma colina verde com o título apoiado nela, sem araucárias (a mãe do Bernardo disse que não combinam com a região; não voltar com elas), Source Serif 4 + Source Sans 3. Aprovado na direção; não recomeçar.
+- A voz vem do áudio dele (`material/audio-carlos.txt`). Nada de erro aleatório, grade de cartões, ícones genéricos ou degradê decorativo (exceção pedida pelo Bernardo: branco para verde claro, separando holding e contato).
 - Interpretação (dez/2026): um único momento forte, "se o problema delas tem solução". Nenhuma outra seção pode competir com ele.
-- Motivos: título apoiado no chão da colina (bens e terra); vazio vinho antes da pergunta (ele ouve primeiro); nome à esquerda, resposta e placa à direita, nos mesmos eixos da holding (é uma conversa só); "Tem família que não precisa de uma" isolada (honestidade).
+- Motivos: título apoiado no chão da colina (bens e terra); vazio verde antes da pergunta (ele ouve primeiro); nome à esquerda, resposta e placa à direita, nos mesmos eixos da holding (é uma conversa só); "Tem família que não precisa de uma" isolada (honestidade).
 - Recomendado: este site substituir o atual e receber o link do Instagram. O Carlos ainda não confirmou.
 
 ## Regras
@@ -31,11 +31,12 @@ Fale com o Bernardo em português, direto. Para ver o site, use o servidor `site
 - Versão anterior: `material/versao-anterior.html` (fora do git) e commits da `main`.
 
 ## Falta
+- [ ] Decidir se a logo muda: o traço vermelho ficou como cor à parte no verde
 - [ ] Carlos corrigir a versão mais jurídica do texto da holding (pedido da mãe, rascunho enviado ao Bernardo em 10/12/2026). Manter frases curtas.
 - [ ] Carlos aprovar o que está com `data-aprovar` no HTML: relato da placa, texto da holding e "Quando quiser conversar, é só chamar."
 - [ ] Carlos aprovar textos e falas (as frases foram ajustadas de leve) e o uso de "todo problema tem solução"
 - [ ] Confirmar outras áreas e atendimento em todo o Brasil
-- [ ] Foto da placa (seção vinho, ao lado da frase da placa) e dele trabalhando (entre a resposta e a holding)
+- [ ] Foto da placa (seção verde, ao lado da frase da placa) e dele trabalhando (entre a resposta e a holding)
 - Logo: não existe arquivo maior que o atual (177 px). Não pedir de novo.
 - [x] GitHub: repositório privado `site-pais`
 - [x] Cloudflare (Worker estático `site-pais`, não Pages): cada push na `main` publica só `public`, conforme `wrangler.jsonc`. Link de teste: https://site-pais.bernardo-db1.workers.dev
