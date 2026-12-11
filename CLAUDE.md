@@ -29,7 +29,7 @@ Fale com o Bernardo em português, direto. Para ver o site, use o servidor `site
 - [ ] Confirmar WhatsApp, e-mail, outras áreas e atendimento em todo o Brasil
 - [ ] Foto da placa da recepção (na seção vinho, junto da frase da placa) e foto dele trabalhando
 - [ ] Logo em tamanho maior (a atual tem 177 px)
-- [ ] GitHub: repositório privado `site-pais`
+- [x] GitHub: repositório privado `site-pais`
 - [ ] Cloudflare Pages: sem comando de build, pasta de saída `public`
 - [ ] Aprovação por escrito, e só depois o domínio
 - [ ] Anotar quantas pessoas chamam por mês, antes e depois
